@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+# data and training outputs
+datasets/military_vehicles/*
+!datasets/military_vehicles/setup_dataset.py
+*_distillation/imagenet_pretrained/
+experiments/*/
+!experiments/scripts/
+results/
+*.pth
+*.pt
+*.onnx
+*.tflite
